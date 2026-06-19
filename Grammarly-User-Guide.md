@@ -1,0 +1,35 @@
+_Disclaimer: This is an example of case study software documentation, created with the purpose of building my technical writing portfolio. I am not affiliated with Grammarly, and information can be outdated as of June 19th, 2026. This document is made for content creation purposes only._
+
+_Read time: 5-8 mins_
+
+Target user: product user
+
+Table of content:
+
+# What is Grammarly?
+Grammarly is an AI-integrated software used to edit and correct written content. Its purpose is to improve the grammar, clarity, and tone of content so that it is easy to read and understand.
+
+## What is Tone-Setting in Grammarly
+
+Grammarly's tone-setting feature analyzes the content based on phrases, punctuation, word choices, structure, and capitalization in order to adapt the text to your desired tone. This feature includes two characteristics: the Tone Detector and the Writing Goals. The first one analyzes your writing based on the aspects mentioned above. Then, it'll tell you the tone used in that particular text, such as hesitant, confident, concerned, or appreciative. The second feature, Writing Goals, allows you to set the tone of your text. That way, Grammarly can send you recommendations to adjust your text to match your desired tone. 
+
+## How to Adjust Your Tone Settings in Grammarly | Step-by-Step Instructions
+_Prerequisites_
+
+_* A free or premium Grammarly account._
+
+_* The Grammarly browser extension or desktop app is installed._
+
+### Step 1: Open the Grammarly Sidebar
+
+Click on the floating Grammarly Widget on the text that you're working on. It should be the green G icon in the bottom right corner of any text.
+
+### Step 2: Access the Tone Insights
+At the bottom of the sidebar that pops up, look for the emoji icon (this represents your current detected tone, like a smiley face or a briefcase). Click on it.
+
+### Step 3: Set Your Target Tone
+Click on Set Goals at the top of the tone breakdown menu.
+
+Under the Tone column, select up to three target tones you want to maintain (e.g., Polite, Empathetic, and Clear).
+
+Click Done. 
