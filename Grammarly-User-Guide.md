@@ -22,12 +22,16 @@ _* The Grammarly browser extension or desktop app is installed._
 
 ### Step 1: Open the Grammarly Sidebar
 
+![s1t step image](https://github.com/Mariaelenadvg/Grammarly-user-guide-example/blob/e004c48ab7fc71c19a1ab584fee9d95fb0e2de0f/1st.jpg)
+
 Click on the floating Grammarly Widget on the text that you're working on. It should be the green G icon in the bottom right corner of any text.
 
 ### Step 2: Access the Tone Insights
+![alt](https://github.com/Mariaelenadvg/Grammarly-user-guide-example/blob/e004c48ab7fc71c19a1ab584fee9d95fb0e2de0f/2nd.jpg)
 At the bottom of the sidebar that pops up, look for the emoji icon (this represents your current detected tone, like a smiley face or a briefcase). Click on it.
 
 ### Step 3: Set Your Target Tone
+![alt](https://github.com/Mariaelenadvg/Grammarly-user-guide-example/blob/e004c48ab7fc71c19a1ab584fee9d95fb0e2de0f/step3.jpg)
 Click on Set Goals at the top of the tone breakdown menu.
 
 Under the Tone column, select up to three target tones you want to maintain (e.g., Polite, Empathetic, and Clear).
