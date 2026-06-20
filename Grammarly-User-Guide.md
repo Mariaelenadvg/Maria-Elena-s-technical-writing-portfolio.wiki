@@ -1,6 +1,6 @@
 _Disclaimer: This is an example of case study software documentation, created with the purpose of building my technical writing portfolio. I am not affiliated with Grammarly, and information can be outdated as of June 19th, 2026. This document is made for content creation purposes only._
 
-_Read time: 5-8 mins_
+_Read time: 2-3 mins_
 
 Target user: product user
 
@@ -8,6 +8,7 @@ Target user: product user
 1. [What is Grammarly](#what-is-grammarly)
 2. [What is Tone-Setting in Grammarly](#what-is-tone-setting-in-grammarly)
 3. [How to Adjust Your Tone Settings in Grammarly | Step-by-Step Instructions](#how-to-adjust-your-tone-settings-in-grammarly--step-by-step-instructions)
+4. [Issue: The Grammarly Widget is missing or not appearing](#issue-the-grammarly-widget-is-missing-or-not-appearing)
 
 # What is Grammarly?
 Grammarly is an AI-integrated software used to edit and correct written content. Its purpose is to improve the grammar, clarity, and tone of content so that it is easy to read and understand.
@@ -40,3 +41,14 @@ Click on Set Goals at the top of the tone breakdown menu.
 Under the Tone column, select up to three target tones you want to maintain (e.g., Polite, Empathetic, and Clear).
 
 Click Done. 
+
+## Troubleshooting
+### Issue: The Grammarly Widget is missing or not appearing
+
+If you are typing in a text field but do not see the green G icon in the bottom right corner, follow these steps:
+
+* Check if the site is blocked: Click the Grammarly extension icon in your browser's toolbar. Ensure the toggle switch for "Check for grammar and spelling on [Current Website]" is turned ON.
+
+* Reload the page: Sometimes a slow internet connection prevents the widget from loading. Save your text, refresh the browser page, and click back into the text field to reinitialize the widget.
+
+💡 Still stuck? If the widget refuses to load on a specific website, that platform may block third-party browser extensions for security reasons (like banking or password input fields). Try copying your text into the standalone Grammarly Desktop App instead.
