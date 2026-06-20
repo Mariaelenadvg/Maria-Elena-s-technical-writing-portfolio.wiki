@@ -4,7 +4,10 @@ _Read time: 5-8 mins_
 
 Target user: product user
 
-Table of content:
+## Table of content:
+1. [What is Grammarly](#what-is-grammarly)
+2. [What is Tone-Setting in Grammarly](#what-is-tone-setting-in-grammarly)
+3. [How to Adjust Your Tone Settings in Grammarly | Step-by-Step Instructions](#how-to-adjust-your-tone-settings-in-grammarly--step-by-step-instructions)
 
 # What is Grammarly?
 Grammarly is an AI-integrated software used to edit and correct written content. Its purpose is to improve the grammar, clarity, and tone of content so that it is easy to read and understand.
