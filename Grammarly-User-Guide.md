@@ -9,6 +9,7 @@ Target user: product user
 2. [What is Tone-Setting in Grammarly](#what-is-tone-setting-in-grammarly)
 3. [How to Adjust Your Tone Settings in Grammarly | Step-by-Step Instructions](#how-to-adjust-your-tone-settings-in-grammarly--step-by-step-instructions)
 4. [Issue: The Grammarly Widget is missing or not appearing](#issue-the-grammarly-widget-is-missing-or-not-appearing)
+5. [Frequently Asked Questions](#frequently-asked-questions)
 
 # What is Grammarly?
 Grammarly is an AI-integrated software used to edit and correct written content. Its purpose is to improve the grammar, clarity, and tone of content so that it is easy to read and understand.
@@ -52,3 +53,9 @@ If you are typing in a text field but do not see the green G icon in the bottom 
 * Reload the page: Sometimes a slow internet connection prevents the widget from loading. Save your text, refresh the browser page, and click back into the text field to reinitialize the widget.
 
 💡 Still stuck? If the widget refuses to load on a specific website, that platform may block third-party browser extensions for security reasons (like banking or password input fields). Try copying your text into the standalone Grammarly Desktop App instead.
+## Frequently Asked Questions
+|Question|Answer|
+---|---|
+|Q: Is the Tone Detector available on the free version of Grammarly?|A: Yes. The basic Tone Detector (which identifies your tone) is free. However, getting advanced suggestions to change or rewrite your text to match a specific goal requires a Grammarly Premium subscription.|
+|Q: Can I set different tone goals for different websites?|A: Currently, Grammarly applies your chosen Writing Goals universally across all sites. If you switch from writing a formal work email to a casual social media post, you will need to manually adjust your goals using the sidebar.|
+|Q: Why can't I see the emoji icon in my sidebar?|A: The Tone Detector requires a minimum of 15 words to accurately analyze your writing. If you have only typed a few words, the emoji icon will remain hidden until you write a bit more.|
