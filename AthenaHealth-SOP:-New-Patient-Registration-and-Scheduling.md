@@ -11,8 +11,13 @@ Before creating a chart for the patient, you need to verify if they are already 
 3. If no matching records appear, click the Create New Patient button.
 ### Part 2: Registering a New Patient:
 1. First, input all the demographic information available for the patient in their chart, such as date of birth, phone number, address, and email. 
-⚠️ Note: Always use the patient's legal name as it appears on their government ID or insurance card to avoid future billing errors.
+
+_⚠️ Note: Always use the patient's legal name as it appears on their government ID or insurance card to avoid future billing errors._
+
 2. Add the patient's insurance information. Start by typing the insurance name (ex, United Healthcare, Molina, Community Health Group) and then type the member ID number. 
-⚠️ Note: Make sure to verify if the insurance is an HMO or PPO. In case it's an HMO, ask if it's associated with a particular medical group or IPA (Independent Practice Association). In case it is, type that as well, separately after the insurance name.
+
+_⚠️ Note: Make sure to verify if the insurance is an HMO or PPO. In case it's an HMO, ask if it's associated with a particular medical group or IPA (Independent Practice Association). In case it is, type that as well, separately after the insurance name._
+
 3. Once you locate the correct policy, select it and click save.
+
 4. Next, verify the eligibility by clicking the Verify Eligibility button. Wait for the status indicator to turn Green (Active). If it turns Red (Inactive), flag the account for front-desk review and proceed with caution.
