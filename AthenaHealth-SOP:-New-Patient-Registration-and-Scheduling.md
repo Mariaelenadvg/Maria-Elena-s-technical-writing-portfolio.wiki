@@ -21,3 +21,11 @@ _⚠️ Note: Make sure to verify if the insurance is an HMO or PPO. In case it'
 3. Once you locate the correct policy, select it and click save.
 
 4. Next, verify the eligibility by clicking the Verify Eligibility button. Wait for the status indicator to turn Green (Active). If it turns Red (Inactive), flag the account for front-desk review and proceed with caution.
+
+Part 3: Booking the Appointment
+1. Click on the Schedule tab in the top navigation menu.
+2. Toggle the "New Scheduling" tool feature for more efficiency.
+3. Filter the dashboard based on Provider, Department/Location, and Appointment Type (e.g., New Patient, Follow Up, Labs, etc).
+4. Click on the desired time. 
+5. Add an appointment line if preferred by the practice, indicating the reason for the visit.
+6. Click on **Book Appointment.**
