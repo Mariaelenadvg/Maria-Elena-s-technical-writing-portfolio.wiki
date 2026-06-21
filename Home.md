@@ -21,11 +21,11 @@ Documentation Types: User Guides, Help Center Articles, Standard Operating Proce
 
 Tools & Platforms: GitHub/Git, Wiki Editing, Markdown.
 
-Core Strengths: Technical writing, process mapping, transforming dense operational workflows into scannable text, formatting for readability.
+Core Strengths: Technical writing, process mapping, transforming dense operational workflows into scannable text, and formatting for readability.
 
 ✉️ Let's Connect!
 I am available for freelance projects and contract roles.
 
-Upwork Profile: [https://www.upwork.com/freelancers/~0110af85cd30fa191a?mp_source=share]
+[Upwork Profile](https://www.upwork.com/freelancers/~0110af85cd30fa191a?mp_source=share)
 
-LinkedIn: [https://www.linkedin.com/in/mariaelenadv/]
+[Linkedin Profile](https://www.linkedin.com/in/mariaelenadv/)
