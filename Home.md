@@ -9,7 +9,7 @@ Description: A comprehensive, beginner-friendly guide that teaches users how to 
 
 **Skills Shown**: Information architecture, UI formatting, customer empathy, Markdown.
 
-### 2. [AthenaHealth: Patient Scheduling SOP](https://github.com/Mariaelenadvg/Maria-Elena-s-technical-writing-portfolio/wiki#2-athenahealth-patient-scheduling-sop)
+### 2. [AthenaHealth: Patient Scheduling SOP](https://github.com/Mariaelenadvg/Maria-Elena-s-technical-writing-portfolio/wiki/AthenaHealth-SOP:-New-Patient-Registration-and-Scheduling)
 Type: Internal Business Documentation / Standard Operating Procedure (SOP)
 
 Description: A precise, sequence-driven workflow guide for medical virtual assistants and front-desk staff demonstrating how to accurately schedule patient appointments within the Athena EHR platform.
